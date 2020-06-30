@@ -7,8 +7,7 @@ Utilising [Pamela Fox JSON Export Apps Script](http://blog.pamelafox.org/2013/06
 
 ### human tab
 
-![](https://imgur.com/v8ULvvN)
-
+![](https://i.imgur.com/v8ULvvN.png)
 ### json tab
-![](https://imgur.com/P9gjrPQ)
+![](https://i.imgur.com/P9gjrPQ.png)
 
