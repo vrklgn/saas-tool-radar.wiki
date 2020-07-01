@@ -12,6 +12,6 @@ I prefer to work issue-based, so check if there is an open issue in the [issue t
 
 Unfortunately GitHub does not support pull requests for Wiki so simply use the [Issue Tracker](https://github.com/vrklgn/saas-tech-radar/issues) to file discussions regarding semantics or overall appliance as well.
 
-You can also find me in both [https://betterit.cloud/](BetterIT) & [MacAdmins](https://www.macadmins.org/) - @vrklgn
+You can also find me in both [BetterIT](https://betterit.cloud/) & [MacAdmins](https://www.macadmins.org/) - @vrklgn
 
 
