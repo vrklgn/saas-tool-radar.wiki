@@ -1,6 +1,7 @@
 # SaaS Tech Radar
 
 **Welcome to the SaaS Tech Radar wiki.**
+
 This wiki will represent the ideas and theoretical portions behind the radar.
 
 Even if it is present in the readme I once again want to emphasise that the work of the SaaS Tech Radar
