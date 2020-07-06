@@ -10,7 +10,7 @@ Yes, indeed, it is - the SaaS Tool Radar's idea is to expand the Tools quadrant 
 
 ### Why do you use [Term] for X ?
 
-Any terminology is subject to change as I see the SaaS Tool Radar as an open discussion. Feel free to [create a Github issue](https://github.com/vrklgn/saas-tech-radar/issues) to discuss a particular term. 
+Any terminology is subject to change as I see the SaaS Tool Radar as an open discussion. Feel free to [create a Github issue](https://github.com/vrklgn/saas-tool-radar/issues) to discuss a particular term. 
 
 ### The relation between "Support" and "Invest" seems weird.
 
