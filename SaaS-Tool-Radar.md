@@ -1,3 +1,7 @@
-## What is a SaaS Tool?
+## What is a SaaS Tool Radar?
+
 ## Quadrants & Rings
-## Isn't Tools already a part of the original radar?
+
+## FAQ
+
+### Isn't Tools already a part of the original radar?
