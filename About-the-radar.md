@@ -1,7 +1,10 @@
-## What is a SaaS Tool?
+## What is a SaaS tool?
+
+A SaaS tool is a SaaS application/software intended for usage to increase productivity usually owned by the IT Admin team.
+Examples: MDM Tools, SaaS Management Tools, Login Services, Project Management, Collaboration platforms. 
+Often these tools have an online component to collaborate from anywhere.
 
 ## Quadrants & Rings
-
 
 ### Rings
 
