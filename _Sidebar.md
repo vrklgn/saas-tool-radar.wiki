@@ -1,5 +1,5 @@
 ## [SaaS Tool Radar](https://github.com/vrklgn/saas-tech-radar/wiki)
 ### [About The Radar](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar)
-* [What is a SaaS Tool Radar?](https://github.com/vrklgn/saas-tech-radar/wiki/SaaS-Tool-Radar#what-is-a-saas-tool)
-* [Quadrants & Rings](https://github.com/vrklgn/saas-tech-radar/wiki/SaaS-Tool-Radar#quadrants--rings)
-* [FAQ](https://github.com/vrklgn/saas-tech-radar/wiki/SaaS-Tool-Radar#faq)
+* [What is a SaaS Tool Radar?](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#what-is-a-saas-tool)
+* [Quadrants & Rings](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#quadrants--rings)
+* [FAQ](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#faq)
