@@ -2,4 +2,5 @@
 ### [About The Radar](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar)
 * [What is a SaaS Tool Radar?](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#what-is-a-saas-tool)
 * [Quadrants & Rings](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#quadrants--rings)
+* [Creating a radar](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#creating-a-radar)
 * [FAQ](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#faq)
