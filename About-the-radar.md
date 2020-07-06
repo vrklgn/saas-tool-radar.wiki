@@ -20,10 +20,10 @@ Often these tools have an online component to collaborate from anywhere.
 
 | Quadrant | Description
 | --- | --- |
-| Compliance | Tools fulfilling a ISO-certification or managing of platforms. - **"How do we ensure that our work is Secure?"** |
-| Platforms | Operating Systems or "Platforms" where software can be run. - **"On what do we work?"**|
-| Collaboration | Tools used to collaborate, most software will sit under this category. - **"Where do we work with each other?"**|
-| Communication | Tools used for communication between employees / customers - **"How do we communicate with each other?"** |
+| Compliance | Tools fulfilling a ISO-certification or managing of platforms. <br> **"How do we ensure that our work is Secure?"** |
+| Platforms | Operating Systems or "Platforms" where software can be run. <br> **"On what do we work?"**|
+| Collaboration | Tools used to collaborate, most software will sit under this category. <br> **"Where do we work with each other?"**|
+| Communication | Tools used for communication between employees / customers. <br> **"How do we communicate with each other?"** |
 
 ## Creating a radar
 
