@@ -25,6 +25,10 @@ Often these tools have an online component to collaborate from anywhere.
 | Collaboration | Tools used to collaborate, most software will sit under this category. - **"Where do we work with each other?"**|
 | Communication | Tools used for communication between employees / customers - **"How do we communicate with each other?"** |
 
+## Creating a radar
+
+_To be done_ 
+
 ## FAQ
 
 ### Isn't "Tools" already a part of the original radar?
