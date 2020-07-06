@@ -1,6 +1,6 @@
-# SaaS Tech Radar
+# SaaS Tool Radar
 
-**Welcome to the SaaS Tech Radar wiki.**
+**Welcome to the SaaS Tool Radar wiki.**
 
 This wiki will represent the ideas and theoretical portions behind the radar.
 
