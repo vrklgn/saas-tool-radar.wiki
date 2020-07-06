@@ -2,6 +2,25 @@
 
 ## Quadrants & Rings
 
+
+### Rings
+
+| Ring | Description |
+| --- | --- |
+| Invest | Where we want to put development / research to make the environment even better (User Education, Initatives, New ways of working etc. |
+| Support | Tools that are part of the software stack that we support. |
+| Assess | Tools we see potential in and want to investigate further. |
+| Obsolete | Tool we want to move away from or have decided against. |
+
+### Quadrants
+
+| Quadrant | Description
+| --- | --- |
+| Compliance | Tools fulfilling a ISO-certification or managing of platforms. <br> **"How do we ensure that our work is Secure?"** |
+| Platforms | Operating Systems or "Platforms" where software can be run. <br> **"On what do we work?"**|
+| Collaboration | Tools used to collaborate, most software will sit under this category. <br> **"Where do we work with each other?"**|
+| Communication | Tools used for communication between employees / customers <br> **"How do we communicate with each other?"** |
+
 ## FAQ
 
 ### Isn't "Tools" already a part of the original radar?
