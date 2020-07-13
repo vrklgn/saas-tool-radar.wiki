@@ -10,44 +10,36 @@ Often these tools have an online component to collaborate from anywhere.
 ### Rings
 
 #### Invest
-> Original: Adopt
 
 Tools we have high confidence in to serve our purpose, also in the future. We want to encourage usage of and want to develop and research further. Thinking about what initiatives we can do to enhance the experience.
 
 #### Support
-> Original: Trial
 
 These tools are commonly used within the company for productivity. They provide the foundation of applications we use to collaborate. However, at the moment, these tools are not being developed on further.
 
 #### Assess
-> Original: Assess
 
 Tools and ideas worth exploring further, we see great potential in these products. We want to evaluate how they would fit in our workspace.
 
 #### Drop
-> Original: Hold
 
 Tools we want to move away from. We rather avoid new projects being started in the tool and want to limit the usage over time to finally decommission the product entirely.
 
 ### Quadrants
 
 #### Collaboration
-> Original: Tools
 
 Tools used to collaborate, most software will sit under this category. <br> **"Where do we work with each other?"**
 
 #### Platforms
-> Original: Platforms
 
 Operating Systems or "Platforms" where software can be run. <br> **"On what do we work?"**
 
 #### Communication
-> Original: Techniques
 
 Tools used for communication between employees / customers <br> **"How do we communicate with each other?"**
 
 #### Compliance
-> Original: Languages & Frameworks
 
 Tools fulfilling a ISO-certification or managing of platforms. <br> **"How do we ensure that our work stays Secure?"**
 
