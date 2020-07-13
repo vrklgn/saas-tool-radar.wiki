@@ -3,4 +3,5 @@
 * [What is a SaaS Tool Radar?](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#what-is-a-saas-tool)
 * [Quadrants & Rings](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#quadrants--rings)
 * [Creating a radar](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#creating-a-radar)
+* [Maintaining a Google Sheet with definitions](https://github.com/vrklgn/saas-tool-radar/wiki/Maintaining-a-Google-Sheet-with-definitions)
 * [FAQ](https://github.com/vrklgn/saas-tech-radar/wiki/About-the-radar#faq)
