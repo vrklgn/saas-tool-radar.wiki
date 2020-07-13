@@ -53,9 +53,9 @@ What quadrant the tool should be in - Example 3 for "Communication"
  * 3: Communication
 
 ### New
-What symbol the tool should be indicated with - Example 1 for a "Star"
- * 0: Regular Blip (Old)
- * 1: Star (New)
+What symbol the tool should be indicated with - Example 1 for ★
+ * 0: ● (Old)
+ * 1: ★ (New)
 
 
 
