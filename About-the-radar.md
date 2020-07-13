@@ -27,7 +27,37 @@ Often these tools have an online component to collaborate from anywhere.
 
 ## Creating a radar
 
-_To be done_ 
+Create a CSV file with the following formatting
+```
+label,ring,quadrant,new
+Zoom,1,3,1
+```
+
+You can utilise example.csv as a basis.
+
+### Label
+Name of the Tool - Example "Zoom"
+
+### Ring
+What ring the tool should be in - Example 1 for "Support"
+ * 0: Invest
+ * 1: Support
+ * 2: Assess
+ * 3: Drop
+
+### Quadrant
+What quadrant the tool should be in - Example 3 for "Communication"
+ * 0: Platforms
+ * 1: Compliance
+ * 2: Collaboration
+ * 3: Communication
+
+### New
+What symbol the tool should be indicated with - Example 1 for a "Star"
+ * 0: Regular Blip (Old)
+ * 1: Star (New)
+
+
 
 ## FAQ
 
