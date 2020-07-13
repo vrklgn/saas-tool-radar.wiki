@@ -45,7 +45,7 @@ Tools fulfilling a ISO-certification or managing of platforms. <br> **"How do we
 
 ## Creating a radar
 
-Create a CSV file with the following formatting
+1. Create a CSV file with the following formatting
 ```
 label,ring,quadrant,new
 Zoom,1,3,1
@@ -53,24 +53,30 @@ Zoom,1,3,1
 
 You can utilise example.csv as a basis.
 
-### Label
+2. Open index.html
+3. Click "Load CSV" at the top
+4. Select your CSV and watch your SaaS Radar get generated!
+
+
+### CSV Options
+#### Label
 Name of the Tool - Example "Zoom"
 
-### Ring
+#### Ring
 What ring the tool should be in - Example 1 for "Support"
  * 0: Invest
  * 1: Support
  * 2: Assess
  * 3: Drop
 
-### Quadrant
+#### Quadrant
 What quadrant the tool should be in - Example 3 for "Communication"
  * 0: Platforms
  * 1: Compliance
  * 2: Collaboration
  * 3: Communication
 
-### New
+#### New
 What symbol the tool should be indicated with - Example 1 for ★
  * 0: ● (Old)
  * 1: ★ (New)
