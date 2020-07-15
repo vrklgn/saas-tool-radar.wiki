@@ -81,6 +81,11 @@ What symbol the tool should be indicated with - Example 1 for ★
  * 0: ● (Old)
  * 1: ★ (New)
 
+ #### Trend
+Indicates a "Stock Exchange"-like symbol next to the tool
+ * 1: Positive Trend
+ * 0: Neutral Trend
+ * -1: Negative Trend
 
 
 ## FAQ
